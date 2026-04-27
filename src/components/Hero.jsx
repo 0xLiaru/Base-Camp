@@ -49,21 +49,21 @@ export default function Hero() {
         </div>
 
         {/* Main Heading */}
-        <h1 className="fade-in-up-delay-1 text-5xl sm:text-6xl lg:text-7xl font-black leading-[1.1] tracking-tight mb-6" id="hero-title">
+        <h1 className="fade-in-up-delay-1 text-5xl sm:text-6xl lg:text-7xl font-black leading-[1.2] tracking-tight mb-8" id="hero-title">
           <span className="text-text-primary">Öğrenci Etkinlikleri:</span>
           <br />
           <span className="shimmer-text">Katıl ve Kazan</span>
         </h1>
 
         {/* Subtitle */}
-        <p className="fade-in-up-delay-2 max-w-2xl mx-auto text-lg sm:text-xl text-text-secondary leading-relaxed mb-12" id="hero-subtitle">
+        <p className="fade-in-up-delay-2 max-w-2xl mx-auto text-lg sm:text-xl text-text-secondary leading-[2] mb-[5rem]" id="hero-subtitle">
           Base ekosisteminde <span className="text-base-blue-light font-semibold">Web3</span> etkinliklerine katıl, 
           görevleri tamamla ve <span className="text-base-blue-light font-semibold">on-chain</span> ödüller kazan.
           Blockchain geleceğini birlikte inşa edelim.
         </p>
 
         {/* CTA Buttons */}
-        <div className="fade-in-up-delay-3 flex flex-col sm:flex-row items-center justify-center gap-4 mb-16" id="hero-cta">
+        <div className="fade-in-up-delay-3 flex flex-col sm:flex-row items-center justify-center gap-6 mb-[6rem]" id="hero-cta">
           <button
             className="btn-connect text-base px-8 py-3.5 glow-blue-strong"
             id="hero-explore-btn"
@@ -84,11 +84,11 @@ export default function Hero() {
         </div>
 
         {/* Stats */}
-        <div className="fade-in-up-delay-3 grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-2xl mx-auto" id="hero-stats">
+        <div className="fade-in-up-delay-3 grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-4xl mx-auto pb-[5rem]" id="hero-stats">
           {stats.map((stat, i) => (
             <div
               key={stat.label}
-              className="glass-card rounded-2xl p-6 flex flex-col items-center gap-3"
+              className="glass-card rounded-2xl p-8 flex flex-col items-center gap-4"
               style={{ animationDelay: `${0.5 + i * 0.1}s` }}
             >
               <div className="text-base-blue">{stat.icon}</div>

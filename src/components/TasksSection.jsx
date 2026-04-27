@@ -104,12 +104,12 @@ export default function TasksSection() {
   }
 
   return (
-    <section className="relative py-32 px-6 lg:px-8" id="görevler">
+    <section className="relative py-[10rem] px-6 lg:px-8" id="görevler">
       <div className="orb orb-purple w-[400px] h-[400px] -top-20 -left-20 opacity-15" />
 
       <div className="relative z-10 max-w-[1480px] mx-auto">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-[6rem]">
           <span className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-sm font-semibold text-purple-400 uppercase tracking-wider mb-5">
             <span className="w-2 h-2 rounded-full bg-purple-400" />
             Görev Sistemi

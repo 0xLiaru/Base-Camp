@@ -20,12 +20,12 @@ function RankBadge({ rank }) {
 
 export default function LeaderboardSection() {
   return (
-    <section className="relative py-32 px-6 lg:px-8" id="liderlik-tablosu">
+    <section className="relative py-[10rem] px-6 lg:px-8" id="liderlik-tablosu">
       <div className="orb orb-blue w-[500px] h-[500px] bottom-0 right-0 opacity-15" />
 
       <div className="relative z-10 max-w-[1480px] mx-auto">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-[6rem]">
           <span className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-sm font-semibold text-amber-400 uppercase tracking-wider mb-5">
             <span className="w-2 h-2 rounded-full bg-amber-400" />
             Sıralama

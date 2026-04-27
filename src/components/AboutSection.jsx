@@ -14,12 +14,12 @@ const features = [
 
 export default function AboutSection() {
   return (
-    <section className="relative py-32 px-6 lg:px-8" id="hakkında">
+    <section className="relative py-[10rem] px-6 lg:px-8" id="hakkında">
       <div className="orb orb-blue w-[400px] h-[400px] top-20 left-1/3 opacity-10" />
 
       <div className="relative z-10 max-w-[1480px] mx-auto">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-[6rem]">
           <span className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-base-blue/10 border border-base-blue/20 text-sm font-semibold text-base-blue-light uppercase tracking-wider mb-5">
             <span className="w-2 h-2 rounded-full bg-base-blue" />
             Hakkında
