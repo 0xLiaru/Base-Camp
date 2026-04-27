@@ -20,7 +20,7 @@ function RankBadge({ rank }) {
 
 export default function LeaderboardSection() {
   return (
-    <section className="relative py-28 px-6 lg:px-8" id="liderlik-tablosu">
+    <section className="relative py-32 px-6 lg:px-8" id="liderlik-tablosu">
       <div className="orb orb-blue w-[500px] h-[500px] bottom-0 right-0 opacity-15" />
 
       <div className="relative z-10 max-w-[1480px] mx-auto">

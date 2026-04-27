@@ -14,7 +14,7 @@ const features = [
 
 export default function AboutSection() {
   return (
-    <section className="relative py-28 px-6 lg:px-8" id="hakkında">
+    <section className="relative py-32 px-6 lg:px-8" id="hakkında">
       <div className="orb orb-blue w-[400px] h-[400px] top-20 left-1/3 opacity-10" />
 
       <div className="relative z-10 max-w-[1480px] mx-auto">

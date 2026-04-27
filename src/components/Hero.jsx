@@ -40,7 +40,7 @@ export default function Hero() {
 
       <div className="relative z-10 max-w-[1480px] mx-auto px-8 lg:px-12 text-center">
         {/* Badge */}
-        <div className="fade-in-up inline-flex items-center gap-2 px-4 py-2 rounded-full bg-base-blue/10 border border-base-blue/20 mb-8" id="hero-badge">
+        <div className="fade-in-up inline-flex items-center gap-2 px-4 py-2 rounded-full bg-base-blue/10 border border-base-blue/20 mb-10" id="hero-badge">
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-base-blue opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-base-blue"></span>
@@ -56,7 +56,7 @@ export default function Hero() {
         </h1>
 
         {/* Subtitle */}
-        <p className="fade-in-up-delay-2 max-w-2xl mx-auto text-lg sm:text-xl text-text-secondary leading-relaxed mb-10" id="hero-subtitle">
+        <p className="fade-in-up-delay-2 max-w-2xl mx-auto text-lg sm:text-xl text-text-secondary leading-relaxed mb-12" id="hero-subtitle">
           Base ekosisteminde <span className="text-base-blue-light font-semibold">Web3</span> etkinliklerine katıl, 
           görevleri tamamla ve <span className="text-base-blue-light font-semibold">on-chain</span> ödüller kazan.
           Blockchain geleceğini birlikte inşa edelim.

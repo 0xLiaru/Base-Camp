@@ -201,7 +201,7 @@ function EventCard({ event, index, onEventClick }) {
 
         {/* CTA Button */}
         <button
-          className="w-full py-3.5 rounded-xl text-base font-semibold transition-all duration-300 flex items-center justify-center gap-2
+          className="w-full py-4 rounded-xl text-base font-semibold transition-all duration-300 flex items-center justify-center gap-2
             bg-base-blue/10 text-base-blue-light border border-base-blue/20
             hover:bg-base-blue hover:text-white hover:border-base-blue hover:shadow-[0_4px_24px_rgba(0,82,255,0.3)]
             active:scale-[0.98]"
@@ -220,7 +220,7 @@ function EventCard({ event, index, onEventClick }) {
 
 export default function EventGrid({ onEventClick }) {
   return (
-    <section className="relative py-28 px-6 lg:px-8" id="events-section">
+    <section className="relative py-32 px-6 lg:px-8" id="events-section">
       {/* Background orb */}
       <div className="orb orb-blue w-[400px] h-[400px] top-0 right-0 opacity-20" />
 
@@ -240,7 +240,7 @@ export default function EventGrid({ onEventClick }) {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6" id="events-grid">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-10" id="events-grid">
           {MOCK_EVENTS.map((event, i) => (
             <EventCard key={event.id} event={event} index={i} onEventClick={onEventClick} />
           ))}

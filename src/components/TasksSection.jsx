@@ -104,7 +104,7 @@ export default function TasksSection() {
   }
 
   return (
-    <section className="relative py-28 px-6 lg:px-8" id="görevler">
+    <section className="relative py-32 px-6 lg:px-8" id="görevler">
       <div className="orb orb-purple w-[400px] h-[400px] -top-20 -left-20 opacity-15" />
 
       <div className="relative z-10 max-w-[1480px] mx-auto">
@@ -123,7 +123,7 @@ export default function TasksSection() {
         </div>
 
         {/* Tasks Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {TASKS.map((task) => {
             const status = taskStates[task.id]
             const isLocked = status === 'locked'
@@ -133,7 +133,7 @@ export default function TasksSection() {
             return (
               <div
                 key={task.id}
-                className={`glass-card rounded-2xl p-7 flex flex-col transition-all duration-300 ${
+                className={`glass-card rounded-[2rem] p-8 flex flex-col transition-all duration-300 ${
                   isLocked ? 'opacity-40 grayscale pointer-events-none' : 'hover:border-purple-500/30 hover:shadow-[0_0_30px_rgba(139,92,246,0.1)]'
                 }`}
               >
